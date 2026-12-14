@@ -126,6 +126,5 @@ If you use OLaPh in academic work, please cite:
 	year = {2027},
 	keywords = {Large Language Models, Natural Language Understanding, Phonemization},
 	pages = {265--276},
-	file = {Submitted Version:C\:\\Users\\devel\\Zotero\\storage\\6NNRJ34I\\Wirth - 2027 - OLaPh Optimal Language Phonemizer.pdf:application/pdf},
 }
 ```
