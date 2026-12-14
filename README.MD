@@ -111,13 +111,21 @@ Phonemization is a critical component in text-to-speech synthesis. Traditional a
 If you use OLaPh in academic work, please cite:
 
 ```bibtex
-@misc{wirth2026olaphoptimallanguagephonemizer,
-      title={OLaPh: Optimal Language Phonemizer}, 
-      author={Johannes Wirth},
-      year={2026},
-      eprint={2509.20086},
-      archivePrefix={arXiv},
-      primaryClass={cs.CL},
-      url={https://arxiv.org/abs/2509.20086}, 
+@inproceedings{wirth_olaph_2027,
+	address = {Cham},
+	title = {{OLaPh}: {Optimal} {Language} {Phonemizer}},
+	isbn = {978-3-032-37249-9},
+	shorttitle = {{OLaPh}},
+	doi = {10.1007/978-3-032-37249-9_22},
+	abstract = {Phonemization is a critical component in text-to-speech synthesis. Traditional approaches rely on deterministic transformations and lexica, while neural methods offer potential for higher generalization on out-of-vocabulary (OOV) terms. We introduce OLaPh (Optimal Language Phonemizer), a hybrid framework that integrates extensive multilingual lexica with advanced NLP techniques and a statistical subword segmentation function. Evaluations on the WikiPron benchmark show OLaPh significantly outperforms established baselines in overall accuracy and maintains robustness on OOV data through advanced fallback mechanisms. To further explore neural generalization, we utilize the framework to synthesize a high-consistency training corpus for an instruction-tuned Large Language Model (LLM). While the deterministic framework remains more accurate overall, the LLM demonstrates strong generalization, matching or partly exceeding the framework’s performance. This suggests that the LLM successfully internalized phonetic intuitions from the synthetic data that transcend the framework’s capabilities. Together, these tools provide a comprehensive, open-source resource for multilingual grapheme-to-phoneme conversion (G2P) research.},
+	language = {en},
+	booktitle = {Text, {Speech}, and {Dialogue}},
+	publisher = {Springer Nature Switzerland},
+	author = {Wirth, Johannes},
+	editor = {Nöth, Elmar and Horák, Aleš and Sojka, Petr},
+	year = {2027},
+	keywords = {Large Language Models, Natural Language Understanding, Phonemization},
+	pages = {265--276},
+	file = {Submitted Version:C\:\\Users\\devel\\Zotero\\storage\\6NNRJ34I\\Wirth - 2027 - OLaPh Optimal Language Phonemizer.pdf:application/pdf},
 }
 ```
